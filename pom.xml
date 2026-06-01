@@ -4,11 +4,19 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.bello</groupId>
-    <artifactId>bello-validation-java</artifactId>
+    <groupId>com.luhnify</groupId>
+    <artifactId>luhnify-java</artifactId>
     <version>1.0.0</version>
-    <name>Bello Validation SDK for Java</name>
-    <description>Official SDK for document validation API.</description>
+    <name>luhnify-java</name>
+    <description>Official Java SDK for the Luhnify Document Validation API</description>
+    <url>https://github.com/Luhnify/luhnify-java</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+        </license>
+    </licenses>
 
     <properties>
         <maven.compiler.source>11</maven.compiler.source>

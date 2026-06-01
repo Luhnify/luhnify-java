@@ -1,8 +1,8 @@
-package com.bello.validation.exception;
+package com.luhnify.validation.exception;
 
 public class ApiException extends RuntimeException {
     private final Integer statusCode;
-    private final Object errors; // Puede ser un String o un Map/Object
+    private final Object errors;
 
     public ApiException(String message, Integer statusCode, Object errors) {
         super(message);

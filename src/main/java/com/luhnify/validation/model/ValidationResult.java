@@ -1,4 +1,4 @@
-package com.bello.validation.model;
+package com.luhnify.validation.model;
 
 import java.util.Map;
 

@@ -1,4 +1,4 @@
-package com.bello.validation.exception;
+package com.luhnify.validation.exception;
 
 public class ApiUsageLimitExceededException extends ApiException {
     public ApiUsageLimitExceededException(String message, Integer statusCode) {
