@@ -16,7 +16,7 @@ public class ValidationClient {
     private final HttpClient httpClient;
     private final Gson gson = new Gson();
 
-    private static final String DEFAULT_BASE_URL = "https://api.luhnify.com/v1";
+    private static final String DEFAULT_BASE_URL = "https://luhnify.com/api/v1";
 
     /**
      * Constructor para uso normal, usa la URL de producción por defecto.
